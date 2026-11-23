@@ -1,0 +1,123 @@
+{
+    "name": "HASHIMOTO Honoka 4:1 JOO Cheonhui",
+    "children": [
+        {
+            "name": "HASHIMOTO Honoka 3:1 HIRANO Miu",
+            "children": [
+                {
+                    "name": "HASHIMOTO Honoka 3:0 TAKAHASHI Bruna",
+                    "children": [
+                        {
+                            "name": "HASHIMOTO Honoka 3:1 HURSEY Anna",
+                            "children": [
+                                {
+                                    "name": "HASHIMOTO Honoka 3:0 ZHANG Sofia-Xuan"
+                                },
+                                {
+                                    "name": "YEH Yi-Tian 1:3 HURSEY Anna"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "MATIUNINA Veronika 0:3 TAKAHASHI Bruna",
+                            "children": [
+                                {
+                                    "name": "MATIUNINA Veronika 3:2 YUAN Jia Nan"
+                                },
+                                {
+                                    "name": "KIM Nayeong 1:3 TAKAHASHI Bruna"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "ZONG Geman 2:3 HIRANO Miu",
+                    "children": [
+                        {
+                            "name": "NAGASAKI Miyu 1:3 ZONG Geman",
+                            "children": [
+                                {
+                                    "name": "NAGASAKI Miyu 3:0 WEI Jingming"
+                                },
+                                {
+                                    "name": "FAN Shuhan 2:3 ZONG Geman"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "ARAPOVIC Hana 2:3 HIRANO Miu",
+                            "children": [
+                                {
+                                    "name": "ARAPOVIC Hana 3:2 PAVADE Prithika"
+                                },
+                                {
+                                    "name": "VORONINA Vlada 1:3 HIRANO Miu"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "AKAE Kaho 0:3 JOO Cheonhui",
+            "children": [
+                {
+                    "name": "SHIBATA Saki 0:3 AKAE Kaho",
+                    "children": [
+                        {
+                            "name": "QIN Yuxuan 1:3 SHIBATA Saki",
+                            "children": [
+                                {
+                                    "name": "QIN Yuxuan 3:0 MOYLAND Sally"
+                                },
+                                {
+                                    "name": "SHIBATA Saki 3:0 DRAGOMAN Andreea"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "HARAC Ece 0:3 AKAE Kaho",
+                            "children": [
+                                {
+                                    "name": "ZARIF Audrey 0:3 HARAC Ece"
+                                },
+                                {
+                                    "name": "AKAE Kaho 3:0 KIHARA Miyuu"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "SZOCS Bernadette 0:3 JOO Cheonhui",
+                    "children": [
+                        {
+                            "name": "SZOCS Bernadette 3:2 WANG Xiaotong",
+                            "children": [
+                                {
+                                    "name": "SZOCS Bernadette 3:1 SAMARA Elizabeta"
+                                },
+                                {
+                                    "name": "PARANANG Orawan 2:3 WANG Xiaotong"
+                                }
+                            ]
+                        },
+                        {
+                            "name": "POLCANOVA Sofia 0:3 JOO Cheonhui",
+                            "children": [
+                                {
+                                    "name": "MURAMATSU Cocona 2:3 POLCANOVA Sofia"
+                                },
+                                {
+                                    "name": "RAHIMI Elina 1:3 JOO Cheonhui"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
