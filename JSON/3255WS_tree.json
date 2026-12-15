@@ -1,0 +1,59 @@
+{
+    "name": "WANG Yidi 3:4 SUN Yingsha",
+    "children": [
+        {
+            "name": "WANG Yidi 4:1 HARIMOTO Miwa",
+            "children": [
+                {
+                    "name": "HAYATA Hina 2:4 WANG Yidi",
+                    "children": [
+                        {
+                            "name": "WANG Manyu 3:4 HAYATA Hina"
+                        },
+                        {
+                            "name": "JOO Cheonhui 1:4 WANG Yidi"
+                        }
+                    ]
+                },
+                {
+                    "name": "HARIMOTO Miwa 4:3 SHI Xunyao",
+                    "children": [
+                        {
+                            "name": "HARIMOTO Miwa 4:3 ODO Satsuki"
+                        },
+                        {
+                            "name": "SATO Hitomi 2:4 SHI Xunyao"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "KUAI Man 1:4 SUN Yingsha",
+            "children": [
+                {
+                    "name": "CHEN Yi 3:4 KUAI Man",
+                    "children": [
+                        {
+                            "name": "CHEN Yi 4:1 ZHU Yuling"
+                        },
+                        {
+                            "name": "SHIN Yubin 0:4 KUAI Man"
+                        }
+                    ]
+                },
+                {
+                    "name": "HASHIMOTO Honoka 1:4 SUN Yingsha",
+                    "children": [
+                        {
+                            "name": "HASHIMOTO Honoka 4:2 WINTER Sabine"
+                        },
+                        {
+                            "name": "CHEN Xingtong 3:4 SUN Yingsha"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

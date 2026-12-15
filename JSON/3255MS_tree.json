@@ -1,0 +1,59 @@
+{
+    "name": "CALDERANO Hugo 4:3 TOGAMI Shunsuke",
+    "children": [
+        {
+            "name": "CALDERANO Hugo 4:3 WANG Chuqin",
+            "children": [
+                {
+                    "name": "MATSUSHIMA Sora 0:4 CALDERANO Hugo",
+                    "children": [
+                        {
+                            "name": "MATSUSHIMA Sora 4:3 JORGIC Darko"
+                        },
+                        {
+                            "name": "ZHOU Qihao 2:4 CALDERANO Hugo"
+                        }
+                    ]
+                },
+                {
+                    "name": "WANG Chuqin 4:1 QIU Dang",
+                    "children": [
+                        {
+                            "name": "WANG Chuqin 4:1 LEBRUN Alexis"
+                        },
+                        {
+                            "name": "FRANZISKA Patrick 3:4 QIU Dang"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "MOREGARDH Truls 1:4 TOGAMI Shunsuke",
+            "children": [
+                {
+                    "name": "WEN Ruibo 0:4 MOREGARDH Truls",
+                    "children": [
+                        {
+                            "name": "WEN Ruibo 4:0 JANG Woojin"
+                        },
+                        {
+                            "name": "MOREGARDH Truls 4:2 LEBRUN Felix"
+                        }
+                    ]
+                },
+                {
+                    "name": "TOGAMI Shunsuke 4:3 HARIMOTO Tomokazu",
+                    "children": [
+                        {
+                            "name": "LIN Shidong 1:4 TOGAMI Shunsuke"
+                        },
+                        {
+                            "name": "LIN Yun-Ju 3:4 HARIMOTO Tomokazu"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
